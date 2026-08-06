@@ -1,0 +1,36 @@
+[
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 1021122,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\3on129y3ecne4.js",
+      ".next\\static\\chunks\\0ive06tq79k9z.js",
+      ".next\\static\\chunks\\0o9dked89xj7s.js",
+      ".next\\static\\chunks\\1inwntv0b4r-7.js",
+      ".next\\static\\chunks\\1rgam1zzcgpcb.js",
+      ".next\\static\\chunks\\08ttfj81-47mu.js",
+      ".next\\static\\chunks\\turbopack-2tvfb539--q24.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 494880,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\3on129y3ecne4.js",
+      ".next\\static\\chunks\\0ive06tq79k9z.js",
+      ".next\\static\\chunks\\1inwntv0b4r-7.js",
+      ".next\\static\\chunks\\1rgam1zzcgpcb.js",
+      ".next\\static\\chunks\\08ttfj81-47mu.js",
+      ".next\\static\\chunks\\turbopack-2tvfb539--q24.js"
+    ]
+  },
+  {
+    "route": "/api/[...slug]",
+    "firstLoadUncompressedJsBytes": 336311,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\2uqhtq0dh5xli.js",
+      ".next\\static\\chunks\\142ujpjinr2h2.js",
+      ".next\\static\\chunks\\turbopack-44h6g2qrnku5l.js"
+    ]
+  }
+]
