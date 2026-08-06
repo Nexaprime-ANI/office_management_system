@@ -1,0 +1,6 @@
+{
+  "name": "Employee Management System",
+  "description": "Comprehensive Employee Management System with Organization Admin and Employee dashboards, attendance live tracking, leave requests, department/designation management, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
