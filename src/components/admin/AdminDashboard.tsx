@@ -40,7 +40,7 @@ export const AdminDashboard: React.FC<{ onNavigate: (tab: string) => void }> = (
 
   // 4. Monthly Attendance Trends (Last 6 Months)
   const monthlyTrendData = useMemo(() => {
-    const months = [];
+    const months: { month: string; rate: number; hours: number }[] = [];
     const now = new Date();
     for (let i = 5; i >= 0; i--) {
       const d = new Date(now.getFullYear(), now.getMonth() - i, 1);
@@ -66,7 +66,7 @@ export const AdminDashboard: React.FC<{ onNavigate: (tab: string) => void }> = (
 
   // 5. Weekly Working Hours Distribution (Last 7 Days)
   const weeklyHoursData = useMemo(() => {
-    const days = [];
+    const days: { day: string; regular: number; overtime: number }[] = [];
     const now = new Date();
     for (let i = 6; i >= 0; i--) {
       const d = new Date(now.getTime() - i * 24 * 60 * 60 * 1000);
