@@ -337,6 +337,12 @@ router.post('/employees', async (req: Request, res: Response): Promise<void> => 
     const orgId = (req as any).user.orgId;
     const parsed = AddEmployeeSchema.parse(req.body);
 
+    const existingEmp = await EmployeeModel.findOne({ email: { $regex: new RegExp(`^${parsed.email}$`, 'i') } });
+    if (existingEmp) {
+      res.status(400).json({ error: 'This email is already in use by another employee account.' });
+      return;
+    }
+
     const totalEmps = await EmployeeModel.countDocuments();
     const nextNum = totalEmps + 1;
     const empId = `EMP${String(nextNum).padStart(4, '0')}`;
